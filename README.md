@@ -1,5 +1,5 @@
 # Màn hình theo dõi phiên sạc: Smart Animate và cảnh báo quá giờ
-[XEM BÀI LÀM Ở ĐÂY](
+[XEM BÀI LÀM Ở ĐÂY](https://www.figma.com/design/QnK2hQSBg9nPKbIGDZn4mO/Untitled?node-id=1-9&t=YoMoVmsAeeT33vVO-1)
 
 ### Ảnh tab Prototype của 2 nút
 <img width="1238" height="678" alt="image" src="https://github.com/user-attachments/assets/43ee3dda-99bd-42a3-a6c5-bd5aef8a7117" />
